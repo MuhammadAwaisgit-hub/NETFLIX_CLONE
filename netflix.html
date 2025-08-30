@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .bebas-neue-regular {
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.75); /* black overlay with opacity */
+        z-index: -1;
+      }
+
+      body {
+        background-color: rgba(0, 0, 0, 0.5);
+        background-image: url(moviesbackground.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        border: none; 
+        margin: 0;
+      }
+      nav {
+        display: flex;
+        height: 128px;
+        margin-left: 3rem;
+        margin-right: 3rem;
+        justify-content: space-between;
+      }
+      .Sign-Up {
+        background-color: rgb(229, 9, 20);
+        font-family: "Bebas Neue", sans-serif;
+        color: white;
+        font-weight: 300;
+        font-size: 1.5rem;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 35px;
+        margin-right: 35px;
+        padding: 1rem;
+        transition-timing-function: ease-out;
+        transition-duration: 0.25s;
+      }
+      .Sign-Up:hover{
+       transform: scale(1.12,1.12);
+        transition-duration: 0.25s;
+
+      }
+      button:hover {
+        background-color: rgb(142, 6, 13);
+        transition: 0.24s ease-in;
+      }
+
+     
+      .search {
+        background-color: rgba(37, 30, 30, 0.4);
+        border-radius: 5px;
+        height: 4rem;
+        width: 20rem;
+        align-self: center;
+        align-content: center;
+        border: none;
+        
+      }
+      .search-button {
+        margin-left: -17.25rem;
+        background-color: rgb(229, 9, 20);
+        font-family: "Bebas Neue", sans-serif;
+        color: white;
+        font-weight: 300;
+        font-size: 1.5rem;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 2rem;
+        margin-top: 2rem;
+        border: none;
+        transition-timing-function: ease-out;
+        transition-duration: 0.25s;
+      }
+      .search-button:hover{
+        transform: scale(1.12,1.12);
+        transition-duration: 0.25s;
+      }
+      #password{
+        font-family: "Bebas Neue", sans-serif;
+        color: white;
+      }
+      .getstart{
+        background-color: rgb(229, 9, 20);
+        font-family: "Bebas Neue", sans-serif;
+        color: white;
+        font-weight: 300;
+        font-size: 1.5rem;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 35px;
+        margin-right: 35px;
+        padding: 1rem;
+        transition-timing-function: ease-out;
+        transition-duration: 0.25s;
+      }
+      .getstart:hover{
+        transform: scale(1.12,1.12);
+        transition-duration: 0.25s;
+        
+      }
+      .content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      #Email-search{
+        background-color: rgba(37, 30, 30, 0.4);
+        border-radius: 5px;
+        height: 4rem;
+        width: 30rem;
+        align-self: center;
+        align-content: center;
+        border: none;
+        font-family: "Bebas Neue", sans-serif;
+        color: white;
+      }
+      .content1{
+        color: white;
+        font-weight: 300;
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 34px;
+      }
+      .break{
+        display: block;
+        text-align: center;
+      }
+      .image{
+        background-image: url(Netflix-N-Symbol-logo.png);
+        background-size:cover;
+        height: 7rem;
+        width: 5rem;
+      }
+      .paraofsub{
+        display: block;
+        text-align: center;
+        margin-top: -1rem;
+      }
+      .emailg{
+        color: white;
+        font-weight: 300;
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 34px;
+        margin-top: -10px;
+      }
+      .box{
+        border: 2px rgb(229, 9, 20) solid;
+        box-shadow: -20px -20px 20px rgb(229, 9, 20, 0.5) ;
+        z-index: -1;
+        background-color: black;
+        border-top-left-radius:  35% ;
+        border-top-right-radius:  35%;
+        border: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 50px;
+      }
+      .emailg{
+        align-self: flex-start;
+
+      }
+      @media( max-width: 1005px){
+        .footer{
+          width: 100%;
+          height: 100%;
+        }
+      }
+      .footer {
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #999;
+  padding: 2rem 3rem;
+  margin-top: 0.6rem;
+  font-family: "Inter", sans-serif;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-title {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: #999;
+}
+
+.footer-title a {
+  color: #999;
+  text-decoration: none;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.footer-links a {
+  color: #999;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+.footer-note {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="image"> </div>
+        <div class="search">
+          <label for="search"><search></search></label>
+          <input
+            id="password"
+            type="email"
+            placeholder="Search movies"
+            class="search"
+            required
+          />
+        </div>
+        <button class="search-button">Search</button>
+        <div>
+          <button class="Sign-Up">Sign Up</button>
+        </div>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="content1">
+        <h1>Unlimited movies, TV <span class="break">shows, and more</span></h1>
+        <p class="paraofsub">Starts at Rs 250. Cancel anytime.</p>
+      </div>
+      <div>
+        <p class="emailg">
+          Ready to watch? Enter your email to create or restart your membership
+        </p>
+      </div>
+      <input
+        id="Email-search"
+        type="email"
+        placeholder="Email address"
+        required
+      />
+      <button class="getstart">Get Started  ></button>
+    </div>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-links">
+      <a href="#">FAQ</a>
+      <a href="#">Help Center</a>
+      <a href="#">Account</a>
+      <a href="#">Media Center</a>
+      <a href="#">Investor Relations</a>
+      <a href="#">Jobs</a>
+      <a href="#">Ways to Watch</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookie Preferences</a>
+      <a href="#">Corporate Information</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <p class="footer-note">Netflix Pakistan Clone - Created for practice</p>
+  </div>
+</footer>
+
+  </body>
+</html>
